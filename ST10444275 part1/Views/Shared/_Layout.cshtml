@@ -1,0 +1,105 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - ST10444275_part1</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/ST10444275_part1.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <!-- Header Section with Navigation Bar -->
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-dark border-bottom box-shadow mb-3" style="background-color: #051f20;">
+            <div class="container-fluid">
+
+                <!-- Brand Logo and Link to Home Page -->
+                <a class="navbar-brand" asp-controller="Home" asp-action="Index">
+                    <i class="fas fa-file-invoice-dollar me-2"></i>CMCS
+                </a>
+
+                <!-- Responsive Menu Toggle Button for Mobile Devices -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse"
+                        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navigation Menu Items - Simple navigation for prototype -->
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+
+                        <!-- Home Link - Main Dashboard -->
+                        <li class="nav-item">
+                            <a class="nav-link text-light" asp-controller="Home" asp-action="Index">
+                                <i class="fas fa-home me-1"></i>Home
+                            </a>
+                        </li>
+
+                        <!-- Demo Links - Showcasing different user roles for prototype -->
+                        <li class="nav-item">
+                            <a class="nav-link text-light" asp-controller="Home" asp-action="Index">
+                                <i class="fas fa-chalkboard-teacher me-1"></i>Lecturer View
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-light" asp-controller="Home" asp-action="Index">
+                                <i class="fas fa-user-tie me-1"></i>Coordinator View
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-light" asp-controller="Home" asp-action="Index">
+                                <i class="fas fa-user-cog me-1"></i>Manager View
+                            </a>
+                        </li>
+                    </ul>
+
+                    <!-- Right-aligned Navigation Items - Simple info for prototype -->
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <span class="navbar-text text-light">
+                                <i class="fas fa-info-circle me-1"></i> Prototype v1.0
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content Container - Where all page content is rendered -->
+    <div class="container-fluid">
+
+        <!-- Main Content Area - This is where each view's content is injected -->
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="border-top footer text-muted" style="background-color: #0b2b26; color: #f8f9fa;">
+        <div class="container text-center">
+
+            <!-- Copyright Information -->
+            &copy; 2025 - Contract Monthly Claim System - PROG6212 POE Part 1
+
+            <!-- Prototype Notice -->
+            <div class="small mt-1">
+                <i class="fas fa-flask me-1"></i>Non-Functional Prototype - Part 1 Submission
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Libraries -->
+    <!-- Bootstrap Bundle with Popper - Required for responsive components -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom Site JavaScript - For additional functionality -->
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    <!-- Section for page-specific scripts - Each view can add its own scripts here -->
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

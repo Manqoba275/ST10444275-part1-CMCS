@@ -1,0 +1,301 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+@{
+    ViewData["Title"] = "Contract Monthly Claim System";
+}
+
+<div class="container-fluid">
+    <!-- Header -->
+    <div class="row p-4 mb-4" style="background-color: #301728;">
+        <div class="col-12 text-center">
+            <h1 style="color: #fff;"><i class="fas fa-file-invoice-dollar me-3"></i>Contract Monthly Claim System</h1>
+            <p class="lead" style="color: #fff;">Streamlining the claim process for IC lecturers</p>
+        </div>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <ul class="nav nav-tabs mb-4" id="myTab" role="tablist" style="border-bottom-color: #163832;">
+        <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="dashboard-tab" data-bs-toggle="tab" data-bs-target="#dashboard" type="button" role="tab" style="background-color: #051f20; color: #fff; border-color: #163832 #163832 transparent;">
+                <i class="fas fa-home me-2"></i>Dashboard
+            </button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="submit-tab" data-bs-toggle="tab" data-bs-target="#submit" type="button" role="tab" style="background-color: #0b2b26; color: #fff; border-color: #163832 #163832 transparent;">
+                <i class="fas fa-plus-circle me-2"></i>Submit Claim
+            </button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="claims-tab" data-bs-toggle="tab" data-bs-target="#claims" type="button" role="tab" style="background-color: #00311f; color: #fff; border-color: #163832 #163832 transparent;">
+                <i class="fas fa-list me-2"></i>My Claims
+            </button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="approve-tab" data-bs-toggle="tab" data-bs-target="#approve" type="button" role="tab" style="background-color: #163832; color: #fff; border-color: #163832 #163832 transparent;">
+                <i class="fas fa-check-circle me-2"></i>Approve Claims
+            </button>
+        </li>
+    </ul>
+
+    <!-- Tab Content -->
+    <div class="tab-content" id="myTabContent">
+        <!-- Dashboard Tab -->
+        <div class="tab-pane fade show active" id="dashboard" role="tabpanel">
+            <div class="row">
+                <div class="col-md-3 mb-4">
+                    <div class="card text-center" style="background-color: #101820; border-color: #163832;">
+                        <div class="card-body" style="color: #fff;">
+                            <h5><i class="fas fa-users" style="color: #fff;"></i></h5>
+                            <h5 style="color: #fff;">2 Lecturers</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="card text-center" style="background-color: #00311f; border-color: #0b5239;">
+                        <div class="card-body" style="color: #fff;">
+                            <h5><i class="fas fa-check-circle" style="color: #fff;"></i></h5>
+                            <h5 style="color: #fff;">1 Approved</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="card text-center" style="background-color: #0b2b26; border-color: #134239;">
+                        <div class="card-body" style="color: #fff;">
+                            <h5><i class="fas fa-clock" style="color: #fff;"></i></h5>
+                            <h5 style="color: #fff;">1 Pending</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="card text-center" style="background-color: #301728; border-color: #4a254c;">
+                        <div class="card-body" style="color: #fff;">
+                            <h5><i class="fas fa-times-circle" style="color: #fff;"></i></h5>
+                            <h5 style="color: #fff;">1 Rejected</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-12">
+                    <div class="card" style="background-color: #101820; border-color: #163832;">
+                        <div class="card-header" style="background-color: #051f20; color: #fff;">
+                            <h5 class="mb-0"><i class="fas fa-tachometer-alt me-2"></i>System Overview</h5>
+                        </div>
+                        <div class="card-body" style="color: #fff;">
+                            <p>Welcome to the Contract Monthly Claim System. This platform allows:</p>
+                            <ul>
+                                <li><strong>Lecturers</strong> to submit monthly claims and track their status</li>
+                                <li><strong>Programme Coordinators</strong> to review and verify claims</li>
+                                <li><strong>Academic Managers</strong> to give final approval on claims</li>
+                            </ul>
+                            <p>Use the tabs above to navigate through the system features.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Submit Claim Tab -->
+        <div class="tab-pane fade" id="submit" role="tabpanel">
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div class="card" style="background-color: #101820; border-color: #163832;">
+                        <div class="card-header" style="background-color: #00311f; color: #fff;">
+                            <h5 class="mb-0"><i class="fas fa-plus-circle me-2"></i>Submit New Claim</h5>
+                        </div>
+                        <div class="card-body" style="color: #fff;">
+                            <form>
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label" style="color: #fff;">Lecturer</label>
+                                        <select class="form-select" style="background-color: #0b2b26; color: #fff; border-color: #163832;">
+                                            <option selected style="background-color: #0b2b26; color: #fff;">Select Lecturer</option>
+                                            <option value="1" style="background-color: #0b2b26; color: #fff;">Dr. Sarah Khumalo</option>
+                                            <option value="2" style="background-color: #0b2b26; color: #fff;">Prof. James Nkosi</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label" style="color: #fff;">Claim Date</label>
+                                        <input type="date" class="form-control" style="background-color: #0b2b26; color: #fff; border-color: #163832;" value="@DateTime.Now.ToString("yyyy-MM-dd")">
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label" style="color: #fff;">Hours Worked</label>
+                                        <input type="number" class="form-control" style="background-color: #0b2b26; color: #fff; border-color: #163832;" placeholder="e.g., 10.5" step="0.5">
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label" style="color: #fff;">Hourly Rate (ZAR)</label>
+                                        <input type="number" class="form-control" style="background-color: #0b2b26; color: #fff; border-color: #163832;" placeholder="e.g., 500">
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label" style="color: #fff;">Total Amount (ZAR)</label>
+                                    <input type="text" class="form-control" style="background-color: #163832; color: #fff; border-color: #1e4e3f; font-size: 1.2rem; font-weight: bold;" value="0.00" readonly>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label" style="color: #fff;">Upload Supporting Document</label>
+                                    <input type="file" class="form-control" style="background-color: #0b2b26; color: #fff; border-color: #163832;">
+                                    <div class="form-text" style="color: #adb5bd !important;">Accepted formats: PDF, DOCX, XLSX. Max size: 5MB.</div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label" style="color: #fff;">Notes</label>
+                                    <textarea class="form-control" rows="3" style="background-color: #0b2b26; color: #fff; border-color: #163832;" placeholder="Additional information about this claim..."></textarea>
+                                </div>
+
+                                <button type="button" class="btn btn-lg w-100" style="background-color: #00311f; color: #fff; border-color: #163832;">
+                                    <i class="fas fa-paper-plane me-2"></i>Submit Claim
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- My Claims Tab -->
+        <div class="tab-pane fade" id="claims" role="tabpanel">
+            <div class="card" style="background-color: #101820; border-color: #163832;">
+                <div class="card-header" style="background-color: #0b2b26; color: #fff;">
+                    <h5 class="mb-0"><i class="fas fa-list me-2"></i>My Claim History</h5>
+                </div>
+                <div class="card-body">
+                    <div class="table-responsive">
+                        <table class="table table-striped table-hover">
+                            <thead style="background-color: #051f20; color: #fff;">
+                                <tr>
+                                    <th style="color: #fff;">Date</th>
+                                    <th style="color: #fff;">Lecturer</th>
+                                    <th style="color: #fff;">Hours</th>
+                                    <th style="color: #fff;">Rate</th>
+                                    <th style="color: #fff;">Total</th>
+                                    <th style="color: #fff;">Status</th>
+                                    <th style="color: #fff;">Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr style="background-color: #0b2b26; color: #fff;">
+                                    <td style="color: #fff;">25 Aug 2025</td>
+                                    <td style="color: #fff;">Dr. Sarah Khumalo</td>
+                                    <td style="color: #fff;">12.5</td>
+                                    <td style="color: #fff;">R 550.00</td>
+                                    <td style="color: #fff;"><strong>R 6,875.00</strong></td>
+                                    <td><span class="badge" style="background-color: #00311f; color: #fff;">Approved</span></td>
+                                    <td>
+                                        <button class="btn btn-sm" style="background-color: #0b2b26; color: #fff; border-color: #163832;">
+                                            <i class="fas fa-eye"></i> View
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr style="background-color: #0b2b26; color: #fff;">
+                                    <td style="color: #fff;">20 Aug 2025</td>
+                                    <td style="color: #fff;">Prof. James Nkosi</td>
+                                    <td style="color: #fff;">8.0</td>
+                                    <td style="color: #fff;">R 550.00</td>
+                                    <td style="color: #fff;"><strong>R 4,400.00</strong></td>
+                                    <td><span class="badge" style="background-color: #163832; color: #fff;">Pending</span></td>
+                                    <td>
+                                        <button class="btn btn-sm" style="background-color: #0b2b26; color: #fff; border-color: #163832;">
+                                            <i class="fas fa-eye"></i> View
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr style="background-color: #0b2b26; color: #fff;">
+                                    <td style="color: #fff;">15 Aug 2025</td>
+                                    <td style="color: #fff;">Dr. Sarah Khumalo</td>
+                                    <td style="color: #fff;">10.0</td>
+                                    <td style="color: #fff;">R 500.00</td>
+                                    <td style="color: #fff;"><strong>R 5,000.00</strong></td>
+                                    <td><span class="badge" style="background-color: #301728; color: #fff;">Rejected</span></td>
+                                    <td>
+                                        <button class="btn btn-sm" style="background-color: #0b2b26; color: #fff; border-color: #163832;">
+                                            <i class="fas fa-eye"></i> View
+                                        </button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Approve Claims Tab -->
+        <div class="tab-pane fade" id="approve" role="tabpanel">
+            <div class="card" style="background-color: #101820; border-color: #163832;">
+                <div class="card-header" style="background-color: #163832; color: #fff;">
+                    <h5 class="mb-0"><i class="fas fa-check-circle me-2"></i>Approve Claims</h5>
+                </div>
+                <div class="card-body">
+                    <div class="table-responsive">
+                        <table class="table table-striped table-hover">
+                            <thead style="background-color: #051f20; color: #fff;">
+                                <tr>
+                                    <th style="color: #fff;">Date</th>
+                                    <th style="color: #fff;">Lecturer</th>
+                                    <th style="color: #fff;">Hours</th>
+                                    <th style="color: #fff;">Rate</th>
+                                    <th style="color: #fff;">Total</th>
+                                    <th style="color: #fff;">Status</th>
+                                    <th style="color: #fff;">Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr style="background-color: #0b2b26; color: #fff;">
+                                    <td style="color: #fff;">20 Aug 2025</td>
+                                    <td style="color: #fff;">Prof. James Nkosi</td>
+                                    <td style="color: #fff;">8.0</td>
+                                    <td style="color: #fff;">R 550.00</td>
+                                    <td style="color: #fff;"><strong>R 4,400.00</strong></td>
+                                    <td><span class="badge" style="background-color: #163832; color: #fff;">Pending</span></td>
+                                    <td>
+                                        <button class="btn btn-sm me-1" style="background-color: #163832; color: #fff; border-color: #1e4e3f;">
+                                            <i class="fas fa-check"></i> Approve
+                                        </button>
+                                        <button class="btn btn-sm" style="background-color: #301728; color: #fff; border-color: #4a254c;">
+                                            <i class="fas fa-times"></i> Reject
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr style="background-color: #0b2b26; color: #fff;">
+                                    <td style="color: #fff;">22 Aug 2025</td>
+                                    <td style="color: #fff;">Dr. Sarah Khumalo</td>
+                                    <td style="color: #fff;">15.0</td>
+                                    <td style="color: #fff;">R 600.00</td>
+                                    <td style="color: #fff;"><strong>R 9,000.00</strong></td>
+                                    <td><span class="badge" style="background-color: #163832; color: #fff;">Pending</span></td>
+                                    <td>
+                                        <button class="btn btn-sm me-1" style="background-color: #163832; color: #fff; border-color: #1e4e3f;">
+                                            <i class="fas fa-check"></i> Approve
+                                        </button>
+                                        <button class="btn btn-sm" style="background-color: #301728; color: #fff; border-color: #4a254c;">
+                                            <i class="fas fa-times"></i> Reject
+                                        </button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Simple script to show active tab on page reload
+        document.addEventListener('DOMContentLoaded', function() {
+            const triggerTabList = [].slice.call(document.querySelectorAll('#myTab button'))
+            triggerTabList.forEach(function(triggerEl) {
+                new bootstrap.Tab(triggerEl)
+            })
+        });
+    </script>
+}
